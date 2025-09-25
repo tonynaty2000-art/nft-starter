@@ -1,0 +1,7 @@
+node_modules
+.env
+.cache
+artifacts
+cache
+coverage
+frontend/node_modules
